@@ -9,9 +9,6 @@ install: nct
 	mkdir -p $(DESTDIR)$(PREFIX)/bin
 	install -m755 nct $(DESTDIR)$(PREFIX)/bin/nct
 
-test: nct
-	./test.sh
-
 clean:
 	rm -f nct
 

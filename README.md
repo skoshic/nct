@@ -43,7 +43,7 @@ Commands:
 - `nct help` or `nct h`: show commands
 - `nct`: opens TUI config
 - `nct e` or `nct edit`: opens /etc/nixos/configuration.nix with your prefered su tool and text editor
-- `nct u` or `nct update`: previews changes and then, gated behind a y/N prompt, installs them with prefered su tool
+- `nct u` or `nct upgrade`: previews changes and then, gated behind a y/N prompt, installs them with prefered su tool
 - `nct sh` `nct shell`: open shell with given pkgs
 - `nct s` or `nct search`: search nixpkgs
 
